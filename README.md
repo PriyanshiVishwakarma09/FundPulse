@@ -6,9 +6,10 @@ A production-grade Android application built with **Kotlin + Jetpack Compose** f
 
 ## 📸 Screenshots
 
+
 | Explore | Fund Detail | Watchlist | Search |
 |---------|------------|-----------|--------|
-| Category grid with shimmer loading | NAV chart with period selector | Folder-based watchlist management | Debounced real-time search |
+| <img src="ExploreScreen.png" width="220" alt="Explore"/> | <img src="StatsScreen.png" width="220" alt="Fund Detail"/> | <img src="WatchList.png" width="220" alt="Watchlist"/> | <img src="SearchScreen.png" width="230" alt="Search"/> |
 
 ---
 
