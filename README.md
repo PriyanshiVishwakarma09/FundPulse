@@ -9,7 +9,7 @@ A production-grade Android application built with **Kotlin + Jetpack Compose** f
 
 | Explore | Fund Detail | Watchlist | Search |
 |---------|------------|-----------|--------|
-| <img src="ExploreScreen.png" width="220" alt="Explore"/> | <img src="StatsScreen.png" width="220" alt="Fund Detail"/> | <img src="WatchList.png" width="220" alt="Watchlist"/> | <img src="SearchScreen.png" width="230" alt="Search"/> |
+| <img src="ExploreScreen.png" width="220" alt="Explore"/> | <img src="StatsScreen.png" width="220" alt="Fund Detail"/> | <img src="WatchList.png" width="220" alt="Watchlist"/> | <img src="Screenshot 2026-04-11 163115.png" width="220" alt="Search"/> |
 
 ---
 
