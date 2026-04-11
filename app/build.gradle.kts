@@ -94,8 +94,16 @@ dependencies {
     // Lottie
     implementation(libs.lottie.compose)
 
-    // System UI Controller
+    // Accompanist
     implementation(libs.accompanist.systemuicontroller)
 
+    // ── Test dependencies (fixes ExampleUnitTest compile error) ──────────────
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+
     debugImplementation(libs.androidx.ui.tooling)
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

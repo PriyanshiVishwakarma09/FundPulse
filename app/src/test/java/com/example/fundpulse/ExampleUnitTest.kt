@@ -1,17 +1,30 @@
 package com.example.fundpulse
 
 import org.junit.Test
-
 import org.junit.Assert.*
 
 /**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
+ * Unit tests for FundPulse logic layer.
  */
 class ExampleUnitTest {
+
     @Test
     fun addition_isCorrect() {
         assertEquals(4, 2 + 2)
+    }
+
+    @Test
+    fun navStringParsing_returnsFloat() {
+        val nav = "195.43"
+        val parsed = nav.toFloatOrNull()
+        assertNotNull(parsed)
+        assertEquals(195.43f, parsed!!, 0.001f)
+    }
+
+    @Test
+    fun nullNavString_returnsNull() {
+        val nav: String? = null
+        val parsed = nav?.toFloatOrNull()
+        assertNull(parsed)
     }
 }

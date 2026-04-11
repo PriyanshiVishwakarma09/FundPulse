@@ -20,7 +20,6 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            // Theme manages dark/light state internally, defaults to dark
             FundPulseTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
