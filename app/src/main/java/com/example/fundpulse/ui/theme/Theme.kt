@@ -11,14 +11,18 @@ import androidx.core.view.WindowCompat
 
 val Emerald = Color(0xFF00C896)
 val EmeraldDark = Color(0xFF00A07A)
+val EmeraldLight = Color(0xFF4DFFC0)
 val DeepNavy = Color(0xFF0A0E1A)
 val SurfaceNavy = Color(0xFF0F1629)
 val CardNavy = Color(0xFF161E35)
 val CardNavyLight = Color(0xFF1E2A45)
 val Silver = Color(0xFFB8C4D8)
+val SilverDark = Color(0xFF7A8BA8)
 val PureWhite = Color(0xFFF0F4FF)
 val ErrorRed = Color(0xFFFF5370)
-
+val WarningAmber = Color(0xFFFFB84D)
+val GainGreen = Color(0xFF00C896)
+val LossRed = Color(0xFFFF4D6A)
 
 val LightBackground = Color(0xFFF5F7FF)
 val LightSurface = Color(0xFFFFFFFF)
@@ -65,6 +69,7 @@ private val LightColorScheme = lightColorScheme(
     outline = Color(0xFFD0D8F0)
 )
 
+val LocalThemeIsDark = compositionLocalOf { false }
 
 @Composable
 fun FundPulseTheme(
@@ -83,9 +88,11 @@ fun FundPulseTheme(
         }
     }
 
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
-        content = content
-    )
+    CompositionLocalProvider(LocalThemeIsDark provides darkTheme) {
+        MaterialTheme(
+            colorScheme = colorScheme,
+            typography = Typography,
+            content = content
+        )
+    }
 }
