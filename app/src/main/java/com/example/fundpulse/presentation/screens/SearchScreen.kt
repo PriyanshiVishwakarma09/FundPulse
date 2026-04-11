@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -76,7 +77,6 @@ fun SearchScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        // Slim TopAppBar with embedded search field
         TopAppBar(
             title = {
                 Row(
@@ -85,7 +85,7 @@ fun SearchScreen(
                         .height(42.dp)
                         .clip(RoundedCornerShape(12.dp))
                         .background(if (isDark) CardNavy else MaterialTheme.colorScheme.surfaceVariant)
-                        .padding(horizontal = 12.dp),
+                        .padding(horizontal = 2.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Icon(Icons.Outlined.Search, null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(16.dp))
@@ -116,7 +116,8 @@ fun SearchScreen(
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back")
                 }
             },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
+            windowInsets = WindowInsets(0, 0, 0, 0)
         )
 
         AnimatedContent(targetState = uiState, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "search") { state ->

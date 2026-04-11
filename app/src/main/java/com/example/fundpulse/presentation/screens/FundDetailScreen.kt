@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -93,7 +94,6 @@ fun FundDetailScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        // ── Slim TopAppBar — consistent with other screens ──────
         TopAppBar(
             title = {
                 Text(
@@ -126,7 +126,8 @@ fun FundDetailScreen(
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = MaterialTheme.colorScheme.background
-            )
+            ),
+            windowInsets = WindowInsets(0, 0, 0, 0)
         )
 
         when {
@@ -306,10 +307,9 @@ private fun NAVLineChart(navData: List<NavData>, isDark: Boolean, modifier: Modi
     }
 }
 
-// ── Fund info table ───────────────────────────────────────────────────────────
 @Composable
 private fun FundInfoSection(fund: com.example.fundpulse.model.MutualFund, isDark: Boolean) {
-    Column(Modifier.padding(horizontal = 20.dp)) {
+    Column(Modifier.padding(horizontal = 2.dp)) {
         Text("Fund Details", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onBackground, modifier = Modifier.padding(bottom = 10.dp))
         val bg = if (isDark) CardNavy else MaterialTheme.colorScheme.surface
         val border = if (isDark) CardNavyLight else MaterialTheme.colorScheme.outline
